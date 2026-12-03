@@ -68,6 +68,5 @@ NOTACCESSED: SYS_ENTITY_TYPE, DEPARTMENT, JOB_POSITION, DEPARTMENT, LEDGER_ACCOU
              CONTRACT, PROJECT_STATUS, PROJECT_STAGE, PERIOD_TYPE,  PROJECT, DOCUMENT_STATUS.
 
 
-
 in bs.base/src/org/plazmaforge/bsolution/base/server/services/SystemInfoServiceImpl.java
 we have "syncPersons" that is dead code and never used with 2 dead querries

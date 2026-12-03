@@ -1,0 +1,8 @@
+-so i have database reverse engineering work to do for plazma 1.05
+i need to inspect the sql requests inside to find foreign keys 
+do u think ua re a good tool to try that?
+i used sqlinspect but it had little results what other tools are there?
+
+-can you generate a script that uses regex based to analyse and find sql querries in a project?
+
+-what tables are toucehd (sql) and waht foreign key do u infer i am doing databse reverse engineering static analysis can u help me? (while sending the analysis from before)
