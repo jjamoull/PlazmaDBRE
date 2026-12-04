@@ -1,0 +1,5 @@
+sqlinspect.product/sqlinspect 
+ -hotspotfinder JDBCHotspotFinder 
+ -dialect mysql 
+ -projectdir "/home/julien/Bureau/Université/M2/Evo log/Command Line/plazma-1.0.5" -outdir "/home/julien/Bureau/Université/M2/Evo log/Command Line/out" 
+ -projectname plazma-1.0.5
