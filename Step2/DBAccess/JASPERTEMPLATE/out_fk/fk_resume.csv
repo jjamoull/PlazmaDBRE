@@ -1,0 +1,100 @@
+﻿table;colonne;table_cible;colonne_cible;occurrences;statut;exemples
+partner;id;v_finance_document;partner_id;15;non vérifiée (pas de --db-url);goods/ExecWorkByPartner.jrxml:26 | goods/ExecWorkList.jrxml:26 | goods/GoodsIncome.jrxml:29 | goods/GoodsOutcome.jrxml:29 | goods/Invoice.jrxml:29
+contact;id;employee;person_id;6;non vérifiée (pas de --db-url);payroll/CrosstabPayrollTotal.jrxml:38 | payroll/RU/ru/CrosstabPayrollTotal.jrxml:38 | project/ProjectStatusByManager.jrxml:36 | project/ProjectStatusByPartner.jrxml:36 | project/RU/ru/ProjectStatusByManager.jrxml:36
+project_status;id;project;project_status_id;6;non vérifiée (pas de --db-url);project/ProjectStatus.jrxml:36 | project/ProjectStatusByManager.jrxml:36 | project/ProjectStatusByPartner.jrxml:36 | project/RU/ru/ProjectStatus.jrxml:36 | project/RU/ru/ProjectStatusByManager.jrxml:36
+employee;person_id;contact;id;5;non vérifiée (pas de --db-url);employee/EmployeeList.jrxml:32 | employee/RU/ru/EmployeeList.jrxml:32 | payroll/PersonPay.jrxml:32 | payroll/RU/ru/PayrollList.jrxml:35 | payroll/RU/ru/PersonPay.jrxml:32
+employee;department_id;department;id;5;non vérifiée (pas de --db-url);employee/EmployeeList.jrxml:32 | employee/RU/ru/EmployeeList.jrxml:32 | payroll/PersonPay.jrxml:32 | payroll/RU/ru/PayrollList.jrxml:35 | payroll/RU/ru/PersonPay.jrxml:32
+v_finance_document;id;sale_serv;id;4;non vérifiée (pas de --db-url);goods/ExecWorkByPartner.jrxml:26 | goods/ExecWorkList.jrxml:26 | goods/RU/ru/ExecWorkByPartner.jrxml:26 | goods/RU/ru/ExecWorkList.jrxml:26
+unit;id;v_product;unit_id;4;non vérifiée (pas de --db-url);goods/GoodsRotate.jrxml:41 | goods/PriceList.jrxml:32 | goods/RU/ru/GoodsRotate.jrxml:41 | goods/RU/ru/PriceList.jrxml:32
+v_def_partner_address;partner_id;partner;id;4;non vérifiée (pas de --db-url);goods/Invoice.jrxml:29 | goods/RU/ru/Invoice.jrxml:29 | goods/RU/ru/WarrantyDocument.jrxml:30 | goods/UA/uk/GoodsTaxWaybill.jrxml:29
+v_product;unit_id;unit;id;4;non vérifiée (pas de --db-url);goods/PurchasePlanReport.jrxml:35 | goods/RU/ru/PurchasePlanReport.jrxml:35 | goods/RU/ru/SalePlanReport.jrxml:35 | goods/SalePlanReport.jrxml:35
+payroll;id;employee_payroll;payroll_id;4;non vérifiée (pas de --db-url);payroll/CrosstabPayrollTotal.jrxml:38 | payroll/PersonPay.jrxml:32 | payroll/RU/ru/CrosstabPayrollTotal.jrxml:38 | payroll/RU/ru/PersonPay.jrxml:32
+employee_total;employee_id;employee;id;4;non vérifiée (pas de --db-url);payroll/CrosstabPayrollTotal.jrxml:38 | payroll/PersonPay.jrxml:32 | payroll/RU/ru/CrosstabPayrollTotal.jrxml:38 | payroll/RU/ru/PersonPay.jrxml:32
+employee_payroll;employee_id;employee;id;4;non vérifiée (pas de --db-url);payroll/CrosstabPayrollTotal.jrxml:38 | payroll/PersonPay.jrxml:32 | payroll/RU/ru/CrosstabPayrollTotal.jrxml:38 | payroll/RU/ru/PersonPay.jrxml:32
+employee;id;project;responsible_id;4;non vérifiée (pas de --db-url);project/ProjectStatusByManager.jrxml:36 | project/ProjectStatusByPartner.jrxml:36 | project/RU/ru/ProjectStatusByManager.jrxml:36 | project/RU/ru/ProjectStatusByPartner.jrxml:36
+partner;id;project;partner_id;4;non vérifiée (pas de --db-url);project/ProjectStatusByManager.jrxml:36 | project/ProjectStatusByPartner.jrxml:36 | project/RU/ru/ProjectStatusByManager.jrxml:36 | project/RU/ru/ProjectStatusByPartner.jrxml:36
+goods_outcome_item;goods_outcome_id;goods_outcome;id;3;non vérifiée (pas de --db-url);goods/GoodsOutcome.jrxml:29 | goods/RU/ru/GoodsOutcome.jrxml:29 | goods/RU/ru/WarrantyDocument.jrxml:30
+v_product;id;goods_outcome_item;product_id;3;non vérifiée (pas de --db-url);goods/GoodsOutcome.jrxml:29 | goods/RU/ru/GoodsOutcome.jrxml:29 | goods/RU/ru/WarrantyDocument.jrxml:30
+organization;id;v_finance_document;organization_id;3;non vérifiée (pas de --db-url);goods/Invoice.jrxml:29 | goods/RU/ru/Invoice.jrxml:29 | goods/UA/uk/GoodsTaxWaybill.jrxml:29
+partner;id;organization;id;3;non vérifiée (pas de --db-url);goods/Invoice.jrxml:29 | goods/RU/ru/Invoice.jrxml:29 | goods/UA/uk/GoodsTaxWaybill.jrxml:29
+ledger_account;id;v_rpt_ldg_account_all;ledger_account_id;2;non vérifiée (pas de --db-url);finance/CrosstabLedgerAccountRotate.jrxml:41 | finance/RU/ru/CrosstabLedgerAccountRotate.jrxml:41
+ledger_account;id;v_rpt_ldg_account_corr;ledger_account_id;2;non vérifiée (pas de --db-url);finance/CrosstabLedgerAccountRotate.jrxml:41 | finance/RU/ru/CrosstabLedgerAccountRotate.jrxml:41
+v_rpt_ldg_account_rest_start;ledger_account_id;v_rpt_ldg_account_all;ledger_account_id;2;non vérifiée (pas de --db-url);finance/CrosstabLedgerAccountRotate.jrxml:41 | finance/RU/ru/CrosstabLedgerAccountRotate.jrxml:41
+v_rpt_ldg_account_corr;ledger_account_id;v_rpt_ldg_account_all;ledger_account_id;2;non vérifiée (pas de --db-url);finance/CrosstabLedgerAccountRotate.jrxml:41 | finance/RU/ru/CrosstabLedgerAccountRotate.jrxml:41
+partner;id;v_rpt_partner_rest_start;partner_id;2;non vérifiée (pas de --db-url);finance/PartnerRestStart.jrxml:38 | finance/RU/ru/PartnerRestStart.jrxml:38
+partner;id;document;organization_id;2;non vérifiée (pas de --db-url);finance/RU/ru/TransportContractInt.jrxml:29 | goods/RU/ru/WarrantyDocument.jrxml:30
+v_finance_document;id;goods_income;id;2;non vérifiée (pas de --db-url);goods/GoodsIncome.jrxml:29 | goods/RU/ru/GoodsIncome.jrxml:29
+v_warehouse;id;goods_income;warehouse_id;2;non vérifiée (pas de --db-url);goods/GoodsIncome.jrxml:29 | goods/RU/ru/GoodsIncome.jrxml:29
+goods_income_item;goods_income_id;goods_income;id;2;non vérifiée (pas de --db-url);goods/GoodsIncome.jrxml:29 | goods/RU/ru/GoodsIncome.jrxml:29
+v_product;id;goods_income_item;product_id;2;non vérifiée (pas de --db-url);goods/GoodsIncome.jrxml:29 | goods/RU/ru/GoodsIncome.jrxml:29
+unit;id;goods_income_item;unit_id;2;non vérifiée (pas de --db-url);goods/GoodsIncome.jrxml:29 | goods/RU/ru/GoodsIncome.jrxml:29
+v_finance_document;id;goods_outcome;id;2;non vérifiée (pas de --db-url);goods/GoodsOutcome.jrxml:29 | goods/RU/ru/GoodsOutcome.jrxml:29
+v_warehouse;id;goods_outcome;warehouse_id;2;non vérifiée (pas de --db-url);goods/GoodsOutcome.jrxml:29 | goods/RU/ru/GoodsOutcome.jrxml:29
+unit;id;goods_outcome_item;unit_id;2;non vérifiée (pas de --db-url);goods/GoodsOutcome.jrxml:29 | goods/RU/ru/GoodsOutcome.jrxml:29
+v_rpt_goods_rotate;product_id;v_product;id;2;non vérifiée (pas de --db-url);goods/GoodsRotate.jrxml:41 | goods/RU/ru/GoodsRotate.jrxml:41
+v_finance_document;id;sale_invoice;id;2;non vérifiée (pas de --db-url);goods/Invoice.jrxml:29 | goods/RU/ru/Invoice.jrxml:29
+sale_invoice_item;sale_invoice_id;sale_invoice;id;2;non vérifiée (pas de --db-url);goods/Invoice.jrxml:29 | goods/RU/ru/Invoice.jrxml:29
+v_product;id;sale_invoice_item;product_id;2;non vérifiée (pas de --db-url);goods/Invoice.jrxml:29 | goods/RU/ru/Invoice.jrxml:29
+unit;id;sale_invoice_item;unit_id;2;non vérifiée (pas de --db-url);goods/Invoice.jrxml:29 | goods/RU/ru/Invoice.jrxml:29
+product_group;id;v_product;product_group_id;2;non vérifiée (pas de --db-url);goods/PriceList.jrxml:32 | goods/RU/ru/PriceList.jrxml:32
+v_finance_document;id;purchase_order;id;2;non vérifiée (pas de --db-url);goods/PurchaseOrder.jrxml:29 | goods/RU/ru/PurchaseOrder.jrxml:29
+v_warehouse;id;purchase_order;warehouse_id;2;non vérifiée (pas de --db-url);goods/PurchaseOrder.jrxml:29 | goods/RU/ru/PurchaseOrder.jrxml:29
+purchase_order_item;purchase_order_id;purchase_order;id;2;non vérifiée (pas de --db-url);goods/PurchaseOrder.jrxml:29 | goods/RU/ru/PurchaseOrder.jrxml:29
+v_product;id;purchase_order_item;product_id;2;non vérifiée (pas de --db-url);goods/PurchaseOrder.jrxml:29 | goods/RU/ru/PurchaseOrder.jrxml:29
+unit;id;purchase_order_item;unit_id;2;non vérifiée (pas de --db-url);goods/PurchaseOrder.jrxml:29 | goods/RU/ru/PurchaseOrder.jrxml:29
+v_finance_document;id;purchase_plan;id;2;non vérifiée (pas de --db-url);goods/PurchasePlanReport.jrxml:35 | goods/RU/ru/PurchasePlanReport.jrxml:35
+purchase_plan_item;purchase_plan_id;purchase_plan;id;2;non vérifiée (pas de --db-url);goods/PurchasePlanReport.jrxml:35 | goods/RU/ru/PurchasePlanReport.jrxml:35
+v_product;id;purchase_plan_item;product_id;2;non vérifiée (pas de --db-url);goods/PurchasePlanReport.jrxml:35 | goods/RU/ru/PurchasePlanReport.jrxml:35
+v_finance_document;id;sale_order;id;2;non vérifiée (pas de --db-url);goods/RU/ru/SaleOrder.jrxml:29 | goods/SaleOrder.jrxml:29
+v_warehouse;id;sale_order;warehouse_id;2;non vérifiée (pas de --db-url);goods/RU/ru/SaleOrder.jrxml:29 | goods/SaleOrder.jrxml:29
+sale_order_item;sale_order_id;sale_order;id;2;non vérifiée (pas de --db-url);goods/RU/ru/SaleOrder.jrxml:29 | goods/SaleOrder.jrxml:29
+v_product;id;sale_order_item;product_id;2;non vérifiée (pas de --db-url);goods/RU/ru/SaleOrder.jrxml:29 | goods/SaleOrder.jrxml:29
+unit;id;sale_order_item;unit_id;2;non vérifiée (pas de --db-url);goods/RU/ru/SaleOrder.jrxml:29 | goods/SaleOrder.jrxml:29
+v_finance_document;id;sale_plan;id;2;non vérifiée (pas de --db-url);goods/RU/ru/SalePlanReport.jrxml:35 | goods/SalePlanReport.jrxml:35
+sale_plan_item;sale_plan_id;sale_plan;id;2;non vérifiée (pas de --db-url);goods/RU/ru/SalePlanReport.jrxml:35 | goods/SalePlanReport.jrxml:35
+v_product;id;sale_plan_item;product_id;2;non vérifiée (pas de --db-url);goods/RU/ru/SalePlanReport.jrxml:35 | goods/SalePlanReport.jrxml:35
+v_warehouse;id;v_rpt_wrh_goods_rest_start;warehouse_id;2;non vérifiée (pas de --db-url);goods/RU/ru/WarehouseGoodsRestStart.jrxml:38 | goods/WarehouseGoodsRestStart.jrxml:38
+v_def_partner_phone;partner_id;partner;id;2;non vérifiée (pas de --db-url);goods/RU/ru/WarrantyDocument.jrxml:30 | goods/UA/uk/GoodsTaxWaybill.jrxml:29
+v_finance_document;id;inventory_move;id;2;non vérifiée (pas de --db-url);inventory/InventoryMove.jrxml:29 | inventory/RU/ru/InventoryMove.jrxml:29
+inventory_move_item;inventory_move_id;inventory_move;id;2;non vérifiée (pas de --db-url);inventory/InventoryMove.jrxml:29 | inventory/RU/ru/InventoryMove.jrxml:29
+v_product;id;inventory_move_item;product_id;2;non vérifiée (pas de --db-url);inventory/InventoryMove.jrxml:29 | inventory/RU/ru/InventoryMove.jrxml:29
+unit;id;inventory_move_item;unit_id;2;non vérifiée (pas de --db-url);inventory/InventoryMove.jrxml:29 | inventory/RU/ru/InventoryMove.jrxml:29
+v_warehouse;id;inventory_move;outcome_warehouse_id;2;non vérifiée (pas de --db-url);inventory/InventoryMove.jrxml:29 | inventory/RU/ru/InventoryMove.jrxml:29
+v_warehouse;id;inventory_move;income_warehouse_id;2;non vérifiée (pas de --db-url);inventory/InventoryMove.jrxml:29 | inventory/RU/ru/InventoryMove.jrxml:29
+v_finance_document;id;inventory_writeoff;id;2;non vérifiée (pas de --db-url);inventory/InventoryWriteoff.jrxml:29 | inventory/RU/ru/InventoryWriteoff.jrxml:29
+v_warehouse;id;inventory_writeoff;warehouse_id;2;non vérifiée (pas de --db-url);inventory/InventoryWriteoff.jrxml:29 | inventory/RU/ru/InventoryWriteoff.jrxml:29
+inventory_writeoff_item;inventory_writeoff_id;inventory_writeoff;id;2;non vérifiée (pas de --db-url);inventory/InventoryWriteoff.jrxml:29 | inventory/RU/ru/InventoryWriteoff.jrxml:29
+v_product;id;inventory_writeoff_item;product_id;2;non vérifiée (pas de --db-url);inventory/InventoryWriteoff.jrxml:29 | inventory/RU/ru/InventoryWriteoff.jrxml:29
+unit;id;inventory_writeoff_item;unit_id;2;non vérifiée (pas de --db-url);inventory/InventoryWriteoff.jrxml:29 | inventory/RU/ru/InventoryWriteoff.jrxml:29
+contactable;id;address;contactable_id;2;non vérifiée (pas de --db-url);partner/PartnerContactBook_address.jrxml:30 | partner/RU/ru/PartnerContactBook_address.jrxml:30
+contactable;id;email;contactable_id;2;non vérifiée (pas de --db-url);partner/PartnerContactBook_emailwww.jrxml:30 | partner/RU/ru/PartnerContactBook_emailwww.jrxml:30
+contactable;id;web;contactable_id;2;non vérifiée (pas de --db-url);partner/PartnerContactBook_emailwww.jrxml:30 | partner/RU/ru/PartnerContactBook_emailwww.jrxml:30
+contactable;id;phone;contactable_id;2;non vérifiée (pas de --db-url);partner/PartnerContactBook_phone.jrxml:30 | partner/RU/ru/PartnerContactBook_phone.jrxml:30
+form_property;id;partner;form_property_id;2;non vérifiée (pas de --db-url);partner/PartnerInfo.jrxml:34 | partner/RU/ru/PartnerInfo.jrxml:34
+partner_group;id;partner;partner_group_id;2;non vérifiée (pas de --db-url);partner/PartnerInfo.jrxml:34 | partner/RU/ru/PartnerInfo.jrxml:34
+industry;id;partner;industry_id;2;non vérifiée (pas de --db-url);partner/PartnerInfo.jrxml:34 | partner/RU/ru/PartnerInfo.jrxml:34
+activity_type;id;partner_activity_type_link;activity_type_id;2;non vérifiée (pas de --db-url);partner/PartnerInfo_activity_type.jrxml:30 | partner/RU/ru/PartnerInfo_activity_type.jrxml:30
+partner_category;id;partner_category_link;partner_category_id;2;non vérifiée (pas de --db-url);partner/PartnerInfo_category.jrxml:30 | partner/RU/ru/PartnerInfo_category.jrxml:30
+project;id;v_project_date_ext;id;2;non vérifiée (pas de --db-url);project/CrosstabProject.jrxml:45 | project/RU/ru/CrosstabProject.jrxml:45
+v_def_contactable_address;owner_id;person;id;1;non vérifiée (pas de --db-url);employee/RU/ru/PersonCard.jrxml:30
+v_def_contactable_phone;owner_id;person;id;1;non vérifiée (pas de --db-url);employee/RU/ru/PersonCard.jrxml:30
+person_card;person_id;person;id;1;non vérifiée (pas de --db-url);employee/RU/ru/PersonCard.jrxml:30
+contact;id;person;id;1;non vérifiée (pas de --db-url);employee/RU/ru/PersonCard.jrxml:30
+person;id;employee;person_id;1;non vérifiée (pas de --db-url);employee/RU/ru/PersonCard.jrxml:30
+country;id;person_card;nationality_id;1;non vérifiée (pas de --db-url);employee/RU/ru/PersonCard.jrxml:30
+speciality;id;person_card;diploma_speciality_id;1;non vérifiée (pas de --db-url);employee/RU/ru/PersonCard.jrxml:30
+person_document_type;id;person_card;document_type_id;1;non vérifiée (pas de --db-url);employee/RU/ru/PersonCard.jrxml:30
+family_status;id;person_card;family_status_id;1;non vérifiée (pas de --db-url);employee/RU/ru/PersonCard.jrxml:30
+document;id;finance_document;id;1;non vérifiée (pas de --db-url);finance/RU/ru/TransportContractInt.jrxml:29
+document;id;contract;id;1;non vérifiée (pas de --db-url);finance/RU/ru/TransportContractInt.jrxml:29
+partner;id;document;partner_id;1;non vérifiée (pas de --db-url);finance/RU/ru/TransportContractInt.jrxml:29
+bank_account;id;contract;organization_bank_account_id;1;non vérifiée (pas de --db-url);finance/RU/ru/TransportContractInt.jrxml:29
+bank_account;id;contract;partner_bank_account_id;1;non vérifiée (pas de --db-url);finance/RU/ru/TransportContractInt.jrxml:29
+v_bank;id;bank_account;bank_id;1;non vérifiée (pas de --db-url);finance/RU/ru/TransportContractInt.jrxml:29
+document;id;goods_outcome;id;1;non vérifiée (pas de --db-url);goods/RU/ru/WarrantyDocument.jrxml:30
+product_instance;id;goods_outcome_item;product_instance_id;1;non vérifiée (pas de --db-url);goods/RU/ru/WarrantyDocument.jrxml:30
+sale_tax_waybill_item;sale_tax_waybill_id;sale_tax_waybill;id;1;non vérifiée (pas de --db-url);goods/UA/uk/GoodsTaxWaybill.jrxml:29
+v_finance_document;id;sale_tax_waybill;id;1;non vérifiée (pas de --db-url);goods/UA/uk/GoodsTaxWaybill.jrxml:29
+v_product;id;sale_tax_waybill_item;product_id;1;non vérifiée (pas de --db-url);goods/UA/uk/GoodsTaxWaybill.jrxml:29
+unit;id;sale_tax_waybill_item;unit_id;1;non vérifiée (pas de --db-url);goods/UA/uk/GoodsTaxWaybill.jrxml:29
+employee;id;employee_total;employee_id;1;non vérifiée (pas de --db-url);payroll/RU/ru/PayrollList.jrxml:35
