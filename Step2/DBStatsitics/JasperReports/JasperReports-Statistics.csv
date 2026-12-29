@@ -1,0 +1,21 @@
+metric;value
+All reports - code lines;75672
+All reports - blank lines;620
+All reports - comment lines;95
+All reports - Jasper JRXML files;100
+All reports - files with detected SQL access;99
+All reports - files without detected SQL access;1
+All reports - SQL accesses detected;99
+All reports - SELECT statements parsed automatically;95
+All reports - UNION statements parsed automatically;2
+All reports - unparsed accesses manually classified as SELECT;2
+All reports - distinct tables and views;85
+All reports - join occurrences;225
+All reports - unique join relations;99
+Sub-schema - tables in scope;31
+Sub-schema - distinct in-scope tables referenced directly;14
+Sub-schema - SQL accesses referencing at least one in-scope table;45
+Sub-schema - join occurrences involving at least one in-scope table;81
+Sub-schema - unique join relations involving at least one in-scope table;27
+Sub-schema - join occurrences with both tables in scope;26
+Sub-schema - unique join relations with both tables in scope;12
